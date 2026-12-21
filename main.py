@@ -1,4 +1,4 @@
-# Smallest Log Timing Extractor: sum every took=<n>ms value on stdin (Decimal-exact, stdin bytes).
+# Smallest Log Timing Extractor: sum every took=<n>ms value from stdin bytes (Decimal-exact).
 import sys,re
 from decimal import*
 getcontext().prec=999
