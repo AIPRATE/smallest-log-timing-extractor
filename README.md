@@ -1,3 +1,9 @@
+![make.fun](https://make.fun/badge/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34.svg)
+![rank](https://make.fun/badge/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34/AIPRATE/smallest-log-timing-extractor/rank.svg)
+![reward](https://make.fun/badge/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34/AIPRATE/smallest-log-timing-extractor/reward.svg)
+
+[make.fun 任务页](https://make.fun/bounty/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34)
+
 # Smallest Log Timing Extractor
 
 make.fun 免费悬赏作品（$2，2026-12-24 截止）。`solution.py` 是参赛代码，
